@@ -1,0 +1,91 @@
+*,*::after,*::before{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+
+#parent{
+    background-color: #24353F;
+
+}
+
+.bg{
+      background-color: #24353F !important;
+}
+
+#login{
+    background-color: #24353F;
+    top:30px;
+    left:25%;
+    box-shadow: 0 0px 25px rgba(0,0,0,0.7);
+
+    h1{
+        color: #17A2B8;
+    }
+}
+.container{
+    width: 90%;
+    margin: auto;
+}
+
+#inputPassword5{
+background-color:#24353F;
+color:white;
+
+}
+input::placeholder{
+    color:#A3B6B6 !important;
+}
+
+
+.btn-outline-custom {
+  color: #17A2B8;
+  border: 1px solid #17A2B8;
+  background-color: transparent;
+}
+
+.btn-outline-custom:hover {
+  color: #fff;
+  background-color: #17A2B8;
+  border-color: #17A2B8;
+}
+
+.link::after{
+    content: '';
+    position: absolute;
+    width: 85%;
+    height: 1.4px;
+    background-color: #fff;
+    bottom: 0;
+    left: 8%;
+    opacity: 0;
+    transition: 0.33s;
+}
+
+.link:hover::after{
+    opacity: 1;
+}
+
+.shadow-nav{
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25) !important;
+  
+
+}
+
+
+
+@media (max-width: 767px) {
+  #navbarSupportedContent button {
+    width: 100%;
+  }
+  #linkToLogout{
+    width: 100%;
+  }
+}
+#btnLogOut:hover{
+    background-color: #FFC107 !important;
+    color: #fff !important;
+    border: none !important;
+    
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>login</title>
+
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+   
+ <div id="parent" class=" vh-100  ">
+  
+
+  <div id="login" class="w-50  position-absolute  text-center py-5">
+    <div class="container">
+  <h1>Smart Login System</h1>
+
+<input type="email" id="loginEmail" class="form-control bg shadow-none mt-4 rounded-1 text-white" aria-describedby="passwordHelpBlock" placeholder='Enter Your Email'>
+
+<input type="password" id="loginPassword" class="form-control bg shadow-none mt-3 rounded-1 mb-2 text-white" aria-describedby="passwordHelpBlock" placeholder='Enter Your Password'>
+
+<p class="d-none alert text-success p-0 mt-1" id="logsuccs" >Succes</p>
+<p class="d-none alert text-danger p-0 mt-1" id="logFill">You Must Fill All Inputs</p>
+<p class="d-none alert text-danger p-0 mt-1" id="worngMassage">The Mail OR Password IS Incorrect</p>
+  <a id="btnLogin"><button type="button"  class="btn btn-outline-custom mt-4 w-100 rounded-1" onclick="login()">Login</button></a> 
+<p class="text-white text-center mt-4">Don’t have an account? <a href="siginUp.html" class="text-white px-1 text-decoration-none link position-relative " >Sign Up</a></p>
+
+  </div>
+  </div>
+
+ </div>
+
+
+
+
+
+    
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/all.min.js"></script>
+    <script src="JS/main.js"></script>
+  </body>
+</html>

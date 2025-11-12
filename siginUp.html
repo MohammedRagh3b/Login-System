@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>siginUp</title>
+
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+   
+ <div id="parent" class=" vh-100  ">
+  
+
+  <div id="login" class="w-50  position-absolute  text-center py-5">
+    <div class="container">
+  <h1>Smart Login System</h1>
+
+<input type="text" id="siginUpName"  oninput="validationForm(this)" class="bg form-control shadow-none mt-4 rounded-1 text-white" aria-describedby="passwordHelpBlock" placeholder='Enter Your Name'>
+<div class="alert text-danger d-none">the name must start wih capetal latter contain three later</div>
+<input type="email" id="siginUpEmail" oninput="validationForm(this)"  class="bg form-control shadow-none mt-3 rounded-1 text-white" aria-describedby="passwordHelpBlock" placeholder='Enter Your Email'>
+<div class="alert text-danger d-none">Ex :ashd@ggg.com</div>
+
+
+  
+<input type="password" id="siginUpPassword" oninput="validationForm(this)" class=" text-white bg form-control shadow-none mt-3 rounded-1 mb-2" aria-describedby="passwordHelpBlock" placeholder='Enter Your Password'>
+<div class="alert text-danger d-none">Must be at least five latter</div>
+
+<p class="d-none alert text-danger p-0 mt-1" id="exist">the mail is exist</p>
+<p class="d-none alert text-success p-0 mt-1" id="succ">Succes</p>
+<p class="d-none alert text-danger p-0 mt-1 " id="tryAggain">The Mail OR Password IS Invaild</p>
+
+<button type="button" id="btnSiginUp" class="btn btn-outline-custom mt-4 w-100 rounded-1">Sigin Up</button>
+<p class="text-white text-center mt-4">You have an account?  <a href="index.html" class="text-white px-1 text-decoration-none link position-relative">Signin</a></p>
+
+
+  </div>
+  </div>
+
+ </div>
+
+
+
+
+
+    
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/all.min.js"></script>
+    <script src="JS/main.js"></script>
+  </body>
+</html>
